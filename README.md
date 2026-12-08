@@ -1,4 +1,4 @@
-# EUROPEAN PARLIAMENT SPEECHES
+# European Parliament speeches
 
 A repository that stores the dataset of the speeches given in the European Parliament (EP) plenary from July 2024 to November 2026, and sourced from the [EP API](https://data.europarl.europa.eu/en/developer-corner/opendata-api). 
 
