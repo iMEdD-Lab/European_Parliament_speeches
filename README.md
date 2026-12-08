@@ -7,7 +7,7 @@ A repository that stores the dataset of the speeches given in the European Parli
 2. speeches_26_11_2026.csv: sample .csv dataset that contains the speeches and the data on the speakers of the plenary of the 26th of November 2026.
 3. speeches_EP.csv.xz: the dataset that contains the speeches and the speaker data for the 10th period of the EP until November 2026.
 
-### The dataset contains 18 columns:
+### The dataset contains 17 columns (excluding the index):
 
 | Column                   | Description                                                                                                                                              |
 | ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------- |
