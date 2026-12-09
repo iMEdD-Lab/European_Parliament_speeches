@@ -4,7 +4,7 @@ A repository that stores the dataset of the speeches given in the European Parli
 
 ### The repo contains three files:
 1. Code_EP_speeches_API.ipynb: the sample notebook that can be used to get the speeches of a plenary meeting (or multiple).
-2. speeches_26_11_2026.csv: sample .csv dataset that contains the speeches and the data on the speakers of the plenary of the 26th of November 2026.
+2. 26_11_2026.csv: sample .csv dataset that contains the speeches and the data on the speakers of the plenary of the 26th of November 2026.
 3. European_parliament_speeches.csv.xz: the dataset that contains the speeches and the speaker data for the 10th period of the EP until November 2026.
 
 ### The dataset contains 17 columns (excluding the index):
